@@ -162,6 +162,12 @@
         <p>Entrez votre montant — le tableau se recalcule automatiquement.</p>
       </div>
 
+      <div class="highlight-box" style="max-width:820px;margin:0 auto 20px;text-align:center;background:#EAF2FB;border:1px solid #B8D0EA;border-radius:10px;padding:14px 18px">
+        <strong>Taux officiel fixe : 1 € = 491,96775 KMF.</strong>
+        Pour 200 €, votre proche devrait recevoir <strong>98 394 KMF</strong>.
+        S'il reçoit moins, la différence correspond aux frais ou à une marge sur le taux.
+      </div>
+
       <!-- Calculateur -->
       <div class="calculator-bar" role="form" aria-label="Calculateur de montant">
         <label for="montant-input">J'envoie :</label>
@@ -180,9 +186,18 @@
           <span class="input-suffix">EUR → KMF</span>
         </div>
         <p class="calc-note" id="calc-note">
-          <!-- Rempli par JavaScript -->
+Pour <strong>200 €</strong> envoyés,
+    l'écart entre le meilleur et le moins bon opérateur est de
+    <strong class="text-green">2 829 KMF</strong>
+    (environ <strong class="text-green">5,75 €</strong> de différence de coût réel).
         </p>
       </div>
+
+      <p style="font-size:0.85rem;color:#555;max-width:820px;margin:0 auto 10px">
+        Classement par <strong>coût réel</strong> uniquement. Certains boutons « Envoyer » sont des liens
+        d'affiliation : nous pouvons toucher une commission, sans coût pour vous, et cela ne change pas le
+        classement. <a href="methode.html">Notre méthode</a>
+      </p>
 
       <!-- Tableau comparatif -->
       <div class="table-wrapper" role="region" aria-label="Tableau comparatif des opérateurs">
@@ -209,12 +224,99 @@
             </tr>
           </thead>
           <tbody id="comparison-tbody">
-            <!-- Rempli par JavaScript -->
-            <tr>
-              <td colspan="7" style="text-align:center;padding:24px;color:#6C757D">
-                Chargement du comparateur…
-              </td>
-            </tr>
+            <!-- Version statique pour 200 € (lisible sans JavaScript) ; remplacée par script.js -->
+<tr class="best-row">
+      <td>
+        <div class="operator-cell">
+          <div class="operator-icon" style="background:#1A73E8;color:#FFFFFF">
+            R
+          </div>
+          <div>
+            <div class="operator-name">
+              Remitly
+              <span class="badge badge-best" style="margin-left:6px">Meilleur</span>
+            </div>
+            <div class="operator-type">Transfert en ligne</div>
+            <div class="operator-type" style="font-style:italic">Offre 1er envoi (relevé 03/12/2026) ; envois suivants : tarif habituel non relevé</div>
+          </div>
+        </div>
+      </td>
+      <td data-label="Frais"><span class="frais-free">0,00 €</span></td>
+      <td data-label="Taux" class="fw-700">494.43</td>
+      <td data-label="Montant reçu">
+        <span class="amount-received best">
+          98 886 KMF
+        </span>
+      </td>
+      <td data-label="Coût réel">
+        <span class="cout-total best">
+          -1,00 €
+        </span>
+      </td>
+      <td data-label="Délai"><span class="badge badge-instant">Instantané</span></td>
+      <td class="td-cta"><a href="https://www.remitly.com/fr/fr/comoros" target="_blank" rel="noopener sponsored" class="btn-table" onclick="trackAffil('remitly', '200')">
+        Envoyer →</a></td>
+    </tr><tr>
+      <td>
+        <div class="operator-cell">
+          <div class="operator-icon" style="background:#FFD700;color:#333">
+            WU
+          </div>
+          <div>
+            <div class="operator-name">
+              Western Union
+            </div>
+            <div class="operator-type">Virement / Carte</div>
+            <div class="operator-type" style="font-style:italic">En ligne (relevé 07/06/2026) ; en agence avec paiement en espèces : 6,90 € de frais</div>
+          </div>
+        </div>
+      </td>
+      <td data-label="Frais"><span class="frais-free">0,00 €</span></td>
+      <td data-label="Taux" class="fw-700">491.97</td>
+      <td data-label="Montant reçu">
+        <span class="amount-received ">
+          98 394 KMF
+        </span>
+      </td>
+      <td data-label="Coût réel">
+        <span class="cout-total ">
+          0,00 €
+        </span>
+      </td>
+      <td data-label="Délai"><span class="badge badge-instant">Instantané</span></td>
+      <td class="td-cta"><a href="https://www.westernunion.com/fr/fr/web/send-money/start" target="_blank" rel="noopener" class="btn-table btn-table-direct">
+        Voir le site →</a></td>
+    </tr><tr>
+      <td>
+        <div class="operator-cell">
+          <div class="operator-icon" style="background:#E31837;color:#fff">
+            RIA
+          </div>
+          <div>
+            <div class="operator-name">
+              RIA Money Transfer
+            </div>
+            <div class="operator-type">Agence physique / En ligne</div>
+            <div class="operator-type" style="font-style:italic">Disponible en agence et en ligne</div>
+          </div>
+        </div>
+      </td>
+      <td data-label="Frais"><span class="frais-paid">+4,75 €</span></td>
+      <td data-label="Taux" class="fw-700">491.97</td>
+      <td data-label="Montant reçu">
+        <span class="amount-received ">
+          96 057 KMF
+        </span>
+      </td>
+      <td data-label="Coût réel">
+        <span class="cout-total worst">
+          4,75 €
+        </span>
+      </td>
+      <td data-label="Délai"><span class="badge badge-fast">1-2 jours</span></td>
+      <td class="td-cta"><a href="https://www.riamoneytransfer.com/fr-fr" target="_blank" rel="noopener" class="btn-table btn-table-direct">
+        Voir le site →</a></td>
+    </tr>
           </tbody>
         </table>
       </div>
@@ -222,11 +324,11 @@
       <p class="table-scroll-hint">← Faites défiler pour voir tout le tableau →</p>
 
       <div class="disclaimer" role="note">
-        <strong>Note :</strong> Les frais affichés sont indicatifs et datés (dernier relevé : 7 juin 2026).
+        <strong>Note :</strong> Seuls les services dont nous avons relevé les frais et le taux sont classés (relevés du 7 juin 2026 pour Western Union et Ria, du 3 décembre 2026 pour Remitly). Taptap Send (0,99 € vers MVola selon son centre d'aide) n'est pas classé : son taux n'a pas été relevé.
         Le taux de référence est la <strong id="taux-marche-display">parité fixe 1 € = 491,96775 KMF</strong>
         (accord monétaire entre la France et les Comores).
         <!-- TODO : Mettre à jour le taux de marché dans script.js (variable TAUX_MARCHE) -->
-        Les taux réels peuvent varier selon l'heure et le montant. Vérifiez toujours sur le site de l'opérateur avant d'envoyer.
+        Les frais et les offres des services changent : vérifiez toujours sur le site de l'opérateur avant d'envoyer.
       </div>
     </div>
   </section>
@@ -259,7 +361,7 @@
         <div class="trust-card">
           <div class="trust-icon" aria-hidden="true">🧭</div>
           <h3><a href="guide.html">Guide pas à pas</a></h3>
-          <p>Comment envoyer de l'argent aux Comores : documents, modes de réception (MVola, Huri Money, Holo, espèces), délais et erreurs à éviter.</p>
+          <p>Comment envoyer de l'argent aux Comores : documents, modes de réception (MVola, Holo, espèces, banque), délais et erreurs à éviter.</p>
         </div>
       </div>
     </div>
@@ -430,6 +532,8 @@
         <h4>Informations</h4>
         <ul>
           <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="methode.html">Notre méthode</a></li>
+          <li><a href="mailto:contact@tauxcomores.com?subject=Signaler%20une%20erreur%20sur%20TauxComores">Signaler une erreur</a></li>
           <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
           <li><a href="a-propos.html">À propos et affiliation</a></li>
         </ul>

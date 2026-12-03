@@ -12,7 +12,9 @@
    ========================================================================== */
 
 /**
- * TODO : Mettre à jour les données chaque semaine.
+ * IMPORTANT : après toute modification de OPERATORS, régénérer la version statique
+ * du tableau dans index.html (tbody #comparison-tbody, montant 200 €) pour Google.
+ * Mettre à jour les relevés (voir SEO/sites/tauxcomores/data/releves.md).
  * - "frais" : frais fixes en EUR
  * - "taux" : taux EUR/KMF proposé par l'opérateur
  * - "tauxMarche" : taux de change du marché (source : XE.com ou Wise mid-market)
@@ -21,20 +23,6 @@
 const TAUX_MARCHE = 491.96775; // Parité fixe EUR/KMF (accord France-Comores)
 
 const OPERATORS = [
-  {
-    id: 'wise',
-    name: 'Wise',
-    type: 'Transfert en ligne',
-    initials: 'W',
-    color: '#4CAF50',
-    frais: 1.19,         // Mis à jour 07/06/2026 — frais variables ~0.43% + fixe (virement bancaire 200€)
-    taux: 491.96775,     // NON VÉRIFIÉ — disponibilité KMF depuis la France à confirmer
-    delai: 'Instantané',
-    delaiClass: 'instant',
-    affilLink: 'https://wise.com/fr/send-money/',
-    hasAffil: true,
-    note: 'Envoi en KMF depuis la France à vérifier'
-  },
   {
     id: 'remitly',
     name: 'Remitly',

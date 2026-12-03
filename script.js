@@ -18,7 +18,7 @@
  * - "tauxMarche" : taux de change du marché (source : XE.com ou Wise mid-market)
  * - "affilLink" : remplacer [WISE_LINK] etc. par vos vrais liens affiliés
  */
-const TAUX_MARCHE = 492.00; // Mis à jour le 07/06/2026 — source : Wise mid-market
+const TAUX_MARCHE = 491.96775; // Parité fixe EUR/KMF (accord France-Comores)
 
 const OPERATORS = [
   {
@@ -28,12 +28,12 @@ const OPERATORS = [
     initials: 'W',
     color: '#4CAF50',
     frais: 1.19,         // Mis à jour 07/06/2026 — frais variables ~0.43% + fixe (virement bancaire 200€)
-    taux: 492.00,        // Mis à jour 07/06/2026 — taux mid-market Wise EUR/KMF
+    taux: 491.96775,     // NON VÉRIFIÉ — disponibilité KMF depuis la France à confirmer
     delai: 'Instantané',
     delaiClass: 'instant',
     affilLink: 'https://wise.com/fr/send-money/',
     hasAffil: true,
-    note: ''
+    note: 'Envoi en KMF depuis la France à vérifier'
   },
   {
     id: 'remitly',
@@ -41,7 +41,7 @@ const OPERATORS = [
     type: 'Transfert en ligne',
     initials: 'R',
     color: '#1A73E8',
-    frais: 2.99,         // TODO : vérifier sur remitly.com
+    frais: 2.99,         // NON VÉRIFIÉ — à relever sur remitly.com
     taux: 491.97,        // TODO : taux indicatif
     delai: 'Instantané',
     delaiClass: 'instant',
@@ -106,7 +106,7 @@ const OPERATORS = [
     delaiClass: 'instant',
     affilLink: 'https://www.orangemoney.com/',
     hasAffil: false,
-    note: 'Disponible sur Orange Money app'
+    note: 'Frais à vérifier dans l\'application'
   }
 ];
 

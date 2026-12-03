@@ -50,23 +50,8 @@ const OPERATORS = [
     note: 'Offre 1er envoi (relevé 03/12/2026) ; envois suivants : tarif habituel non relevé'
   },
   {
-    id: 'western-union-cash',
-    name: 'Western Union',
-    type: 'Espèces en agence',
-    initials: 'WU',
-    color: '#FFD700',
-    textColor: '#333',
-    frais: 6.90,         // Confirmé 07/06/2026 — paiement espèces
-    taux: 491.9678,      // Confirmé 07/06/2026
-    delai: 'Instantané',
-    delaiClass: 'instant',
-    affilLink: 'https://www.westernunion.com/fr/fr/web/send-money/start',
-    hasAffil: false,
-    note: 'Retrait cash en agence'
-  },
-  {
     id: 'western-union-online',
-    name: 'Western Union En ligne',
+    name: 'Western Union',
     type: 'Virement / Carte',
     initials: 'WU',
     color: '#FFD700',
@@ -77,7 +62,7 @@ const OPERATORS = [
     delaiClass: 'instant',
     affilLink: 'https://www.westernunion.com/fr/fr/web/send-money/start',
     hasAffil: false,
-    note: 'En ligne, sans frais fixes'
+    note: 'En ligne (relevé 07/06/2026) ; en agence avec paiement en espèces : 6,90 € de frais'
   },
   {
     id: 'ria',
@@ -93,20 +78,6 @@ const OPERATORS = [
     affilLink: 'https://www.riamoneytransfer.com/fr-fr',
     hasAffil: false,
     note: 'Disponible en agence et en ligne'
-  },
-  {
-    id: 'orange-money',
-    name: 'Orange Money Europe',
-    type: 'Mobile Money',
-    initials: 'OM',
-    color: '#FF6600',
-    frais: 2.99,         // TODO : vérifier sur orangemoney.com
-    taux: 491.97,        // TODO : taux indicatif
-    delai: 'Instantané',
-    delaiClass: 'instant',
-    affilLink: 'https://www.orangemoney.com/',
-    hasAffil: false,
-    note: 'Frais à vérifier dans l\'application'
   }
 ];
 
@@ -297,7 +268,7 @@ function updateCalcNote() {
   const ops = getEnrichedOperators(currentAmount);
   const best = ops[0];
   const worst = ops[ops.length - 1];
-  const diff = worst.calc.received - best.calc.received;
+  const diff = best.calc.received - worst.calc.received;
   note.innerHTML = `Pour <strong>${currentAmount.toLocaleString('fr-FR')} €</strong> envoyés,
     l'écart entre le meilleur et le moins bon opérateur est de
     <strong class="text-green">${new Intl.NumberFormat('fr-FR').format(diff)} KMF</strong>

@@ -41,13 +41,13 @@ const OPERATORS = [
     type: 'Transfert en ligne',
     initials: 'R',
     color: '#1A73E8',
-    frais: 2.99,         // NON VÉRIFIÉ — à relever sur remitly.com
-    taux: 491.97,        // TODO : taux indicatif
+    frais: 0,            // Relevé 03/12/2026 — 1,79 € remisés (offre de bienvenue, 1er envoi)
+    taux: 494.43,        // Relevé 03/12/2026 — « taux de bienvenue » (1er envoi) ; tarif habituel non relevé
     delai: 'Instantané',
     delaiClass: 'instant',
     affilLink: 'https://www.remitly.com/fr/fr/comoros',
     hasAffil: true,
-    note: ''
+    note: 'Offre 1er envoi (relevé 03/12/2026) ; envois suivants : tarif habituel non relevé'
   },
   {
     id: 'western-union-cash',
@@ -245,6 +245,7 @@ function renderTable() {
               ${isBest ? '<span class="badge badge-best" style="margin-left:6px">Meilleur</span>' : ''}
             </div>
             <div class="operator-type">${op.type}</div>
+            ${op.note ? `<div class="operator-type" style="font-style:italic">${op.note}</div>` : ''}
           </div>
         </div>
       </td>

@@ -379,7 +379,7 @@ function initCookieBanner() {
     btnAccept.addEventListener('click', function () {
       localStorage.setItem('kmt_cookie_consent', 'accepted');
       banner.style.display = 'none';
-      // TODO : Initialiser vos outils analytics ici
+      if (typeof window.tcLoadGA === 'function') window.tcLoadGA();
       console.log('[TauxComores] Consentement cookies : accepté');
     });
   }

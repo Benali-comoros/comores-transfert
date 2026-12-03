@@ -43,12 +43,18 @@
   }
   </script>
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3VJCV4PMMX"></script>
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-3VJCV4PMMX');
+    /* GA4 chargé seulement après consentement (CNIL) */
+    window.tcLoadGA = function () {
+      if (window.__tcGA) return; window.__tcGA = true;
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-3VJCV4PMMX';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-3VJCV4PMMX');
+    };
+    try { if (localStorage.getItem('kmt_cookie_consent') === 'accepted') tcLoadGA(); } catch (e) {}
   </script>
 
   <link rel="stylesheet" href="style.css" />
@@ -65,7 +71,7 @@
       <p>
         Nous utilisons des cookies pour mesurer l'audience et améliorer votre expérience.
         Les liens vers nos partenaires contiennent des liens affiliés.
-        <a href="#footer-legal">En savoir plus</a>
+        <a href="politique-confidentialite.html">En savoir plus</a>
       </p>
       <button class="btn-accept">Accepter</button>
       <button class="btn-decline">Refuser</button>
@@ -383,6 +389,9 @@
           <li><a href="index.html">Accueil</a></li>
           <li><a href="index.html#comparateur">Comparateur</a></li>
           <li><a href="guide.html">Guide pratique</a></li>
+          <li><a href="comparatif-2026.html">Comparatif des frais 2026</a></li>
+          <li><a href="mvola-france.html">Envoyer sur Mvola depuis la France</a></li>
+          <li><a href="western-union-alternatives.html">Alternatives à Western Union</a></li>
           <li><a href="index.html#contact">Alertes taux</a></li>
         </ul>
       </div>
@@ -390,10 +399,9 @@
       <div class="footer-col">
         <h4>Informations</h4>
         <ul>
-          <li><a href="#footer-legal">Mentions légales</a></li>
-          <li><a href="#footer-legal">Politique RGPD</a></li>
-          <li><a href="#footer-legal">Disclaimer affiliation</a></li>
-          <!-- TODO : Créer des pages mentions légales et RGPD dédiées -->
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+          <li><a href="a-propos.html">À propos et affiliation</a></li>
         </ul>
       </div>
     </div>

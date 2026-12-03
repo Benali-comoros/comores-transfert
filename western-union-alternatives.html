@@ -67,15 +67,32 @@
     ]
   }
   </script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3VJCV4PMMX"></script>
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag("js", new Date());
-    gtag("config", "G-3VJCV4PMMX");
+    /* GA4 chargé seulement après consentement (CNIL) */
+    window.tcLoadGA = function () {
+      if (window.__tcGA) return; window.__tcGA = true;
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-3VJCV4PMMX';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-3VJCV4PMMX');
+    };
+    try { if (localStorage.getItem('kmt_cookie_consent') === 'accepted') tcLoadGA(); } catch (e) {}
   </script>
 </head>
 <body>
+  <div id="cookie-banner" role="dialog" aria-label="Consentement cookies" style="display:none">
+    <div class="cookie-inner">
+      <p>
+        Nous utilisons des cookies pour mesurer l'audience et améliorer votre expérience.
+        Les liens vers nos partenaires contiennent des liens affiliés.
+        <a href="politique-confidentialite.html">En savoir plus</a>
+      </p>
+      <button class="btn-accept">Accepter</button>
+      <button class="btn-decline">Refuser</button>
+    </div>
+  </div>
 
   <header>
     <nav class="navbar">

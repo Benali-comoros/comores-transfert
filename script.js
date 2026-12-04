@@ -401,35 +401,6 @@ function initFAQ() {
   });
 }
 
-/* ==========================================================================
-   11. NEWSLETTER (simulation)
-   ========================================================================== */
-
-function initNewsletter() {
-  const form = document.getElementById('newsletter-form');
-  if (!form) return;
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    const email = this.querySelector('input[type="email"]').value;
-    if (!email) return;
-
-    const formEl = this;
-    formEl.querySelector('button').disabled = true;
-
-    fetch('https://script.google.com/macros/s/AKfycbwUFnhDaWrezBQ35lo2JtFxJhpLbzdBARAdb5mlYX9gsB9d1LZgN-65f-67ktbp2j5F/exec?email=' + encodeURIComponent(email), {
-      mode: 'no-cors',
-    })
-      .then(() => {
-        formEl.innerHTML = `<p style="color:var(--green);font-weight:700;font-size:1rem;">
-          ✓ Merci ! Vous recevrez les mises à jour des taux par email.</p>`;
-      })
-      .catch(() => {
-        formEl.querySelector('button').disabled = false;
-        alert('Une erreur est survenue, veuillez réessayer.');
-      });
-  });
-}
 
 /* ==========================================================================
    12. INITIALISATION
@@ -443,7 +414,6 @@ document.addEventListener('DOMContentLoaded', function () {
   renderTable();
   updateCalcNote();
   initFAQ();
-  initNewsletter();
 
   console.log('[TauxComores] Site initialisé. Taux de marché :', TAUX_MARCHE, 'EUR/KMF');
   console.log('[TauxComores] TODO : Remplacer les [XXXX_LINK] par vos vrais liens affiliés dans script.js');

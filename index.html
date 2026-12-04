@@ -96,7 +96,7 @@
         <a href="index.html" class="active">Accueil</a>
         <a href="index.html#comparateur">Comparer</a>
         <a href="guide.html">Guide</a>
-        <a href="index.html#contact" class="nav-cta">Alertes taux</a>
+        <a href="comparatif-2026.html" class="nav-cta">Comparatif 2026</a>
       </nav>
     </div>
   </header>
@@ -131,8 +131,8 @@
 
       <div class="hero-stats">
         <div class="stat-item">
-          <span class="stat-number">6</span>
-          <span class="stat-label">Opérateurs comparés</span>
+          <span class="stat-number">3</span>
+          <span class="stat-label">Services relevés et classés</span>
         </div>
         <div class="stat-item">
           <span class="stat-number">100%</span>
@@ -142,10 +142,9 @@
           <span class="stat-number">0 €</span>
           <span class="stat-label">Frais de comparaison</span>
         </div>
-        <!-- TODO : Mettre à jour la date de mise à jour chaque semaine -->
         <div class="stat-item">
-          <span class="stat-number" id="update-date">07/06</span>
-          <span class="stat-label">Dernière mise à jour</span>
+          <span class="stat-number" id="update-date">03/12</span>
+          <span class="stat-label">Dernier relevé</span>
         </div>
       </div>
     </div>
@@ -327,7 +326,6 @@ Pour <strong>200 €</strong> envoyés,
         <strong>Note :</strong> Seuls les services dont nous avons relevé les frais et le taux sont classés (relevés du 7 juin 2026 pour Western Union et Ria, du 3 décembre 2026 pour Remitly). Taptap Send (0,99 € vers MVola selon son centre d'aide) n'est pas classé : son taux n'a pas été relevé.
         Le taux de référence est la <strong id="taux-marche-display">parité fixe 1 € = 491,96775 KMF</strong>
         (accord monétaire entre la France et les Comores).
-        <!-- TODO : Mettre à jour le taux de marché dans script.js (variable TAUX_MARCHE) -->
         Les frais et les offres des services changent : vérifiez toujours sur le site de l'opérateur avant d'envoyer.
       </div>
     </div>
@@ -439,8 +437,8 @@ Pour <strong>200 €</strong> envoyés,
           <div class="step-number" aria-hidden="true">2</div>
           <h3>Comparez le vrai coût</h3>
           <p>
-            Regardez la colonne "Coût réel" — c'est ce que vous perdez
-            réellement par rapport au taux de marché.
+            Regardez la colonne "Coût réel" : frais + écart éventuel
+            au taux fixe de 491,97 KMF pour 1 €.
           </p>
         </div>
 
@@ -457,44 +455,11 @@ Pour <strong>200 €</strong> envoyés,
           <div class="step-number" aria-hidden="true">4</div>
           <h3>Revenez avant chaque envoi</h3>
           <p>
-            Les frais changent. Abonnez-vous à nos alertes pour être
-            prévenu quand le meilleur tarif change.
+            Les frais et les offres changent. Revenez vérifier le comparateur
+            avant chaque envoi : chaque relevé est daté.
           </p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       NEWSLETTER / ALERTES TAUX
-       ====================================================================== -->
-  <section class="newsletter" id="contact" aria-labelledby="newsletter-title">
-    <div class="newsletter-inner">
-      <div class="section-header" style="margin-bottom:0">
-        <p class="section-label">Alertes gratuites</p>
-        <h2 id="newsletter-title">Soyez alerté quand le meilleur taux change</h2>
-        <p style="margin-top:10px">
-          On vous envoie un email quand le classement change. Gratuit, sans spam, désabonnement en 1 clic.
-        </p>
-      </div>
-
-      <form id="newsletter-form" class="newsletter-form" novalidate style="margin-top:24px">
-        <input
-          type="email"
-          placeholder="votre@email.com"
-          required
-          aria-label="Votre adresse email"
-          autocomplete="email"
-        />
-        <!-- TODO : Connecter ce formulaire à Brevo (ex-SendinBlue), Mailchimp,
-             ou ConvertKit. Tous proposent un plan gratuit. -->
-        <button type="submit">Je m'abonne</button>
-      </form>
-
-      <p class="newsletter-legal">
-        Vos données ne sont pas partagées. Conformément au RGPD, vous pouvez
-        demander la suppression à tout moment.
-      </p>
     </div>
   </section>
 
@@ -524,7 +489,6 @@ Pour <strong>200 €</strong> envoyés,
           <li><a href="comparatif-2026.html">Comparatif des frais 2026</a></li>
           <li><a href="mvola-france.html">Envoyer sur Mvola depuis la France</a></li>
           <li><a href="western-union-alternatives.html">Alternatives à Western Union</a></li>
-          <li><a href="index.html#contact">Alertes taux</a></li>
         </ul>
       </div>
 
@@ -546,7 +510,7 @@ Pour <strong>200 €</strong> envoyés,
         <!-- TODO : Mettre à jour l'année ou la générer via JS -->
       </p>
       <small>
-        Dernière mise à jour du tableau : <span id="footer-update">07 juin 2026</span>
+        Derniers relevés : <span id="footer-update">Remitly 3 décembre 2026 ; Western Union et Ria 7 juin 2026</span>
         <!-- TODO : Mettre à jour cette date chaque semaine -->
       </small>
     </div>

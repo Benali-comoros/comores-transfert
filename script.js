@@ -44,13 +44,13 @@ const OPERATORS = [
     initials: 'WU',
     color: '#FFD700',
     textColor: '#333',
-    frais: 0.00,         // Confirmé 07/06/2026 — paiement hors espèces
-    taux: 491.9678,      // Confirmé 07/06/2026
+    frais: 3.99,         // Relevé 11/12/2026 — carte ou virement, retrait en espèces
+    taux: 491.9678,      // Relevé 11/12/2026
     delai: 'Instantané',
     delaiClass: 'instant',
     affilLink: 'https://www.westernunion.com/fr/fr/web/send-money/start',
     hasAffil: false,
-    note: 'En ligne (relevé 07/06/2026) ; en agence avec paiement en espèces : 6,90 € de frais'
+    note: 'Retrait en espèces, paiement par carte (relevé 11/12/2026) ; vers MVola ou Holo : 0 € (offre en cours) ; paiement en espèces : 6,90 €'
   },
   {
     id: 'ria',
@@ -59,13 +59,13 @@ const OPERATORS = [
     initials: 'RIA',
     color: '#E31837',
     textColor: '#fff',
-    frais: 4.75,         // Confirmé 07/06/2026
-    taux: 491.97,        // Confirmé 07/06/2026
+    frais: 1.90,         // Relevé 11/12/2026 — carte, vers compte bancaire (0 € au 1er envoi)
+    taux: 500,           // Relevé 11/12/2026 — taux promotionnel « Celebration rate », durée non précisée
     delai: '1-2 jours',
     delaiClass: 'fast',
     affilLink: 'https://www.riamoneytransfer.com/fr-fr',
     hasAffil: false,
-    note: 'Disponible en agence et en ligne'
+    note: 'Vers une banque, taux promotionnel (relevé 11/12/2026) ; portefeuille mobile : 2,90 € ; espèces : 7,90 €'
   }
 ];
 
